@@ -4,8 +4,11 @@ Egy klasszikus arcade-stílusú lövölde-játék, amely Java Swing-ben készül
 
 *(Készült a Budapesti Műszaki és Gazdaságtudományi Egyetem - A programozás alapjai 3 tantárgy nagyházi feladataként.)*
 
+## Játék
+<img width="1495" height="989" alt="image" src="https://github.com/user-attachments/assets/5ce2da02-e337-44ce-ba81-58474af97bd4" />
 
-## 📋 Funkciók
+
+## Funkciók
 
 - **Dinamikus Gameplay**: Kerüld el és semmisítsd meg a különböző méretű aszteroidákat
 - **Pontozási Rendszer**: Állandó statisztikai nyilvántartás a legjobb eredmények tárolásához
@@ -13,7 +16,7 @@ Egy klasszikus arcade-stílusú lövölde-játék, amely Java Swing-ben készül
 - **Ütközésdetektálás**: Valós idejű hitbox ütközésvizsgálat
 - **Játékállapot-kezelés**: Zökkenőmentes menü- és statisztikanavigáció
 
-## 🎮 Játékmechanika
+## Játékmechanika
 
 - **Játékos**: Irányítsd az űrhajót billentyűzettel
 - **Aszteroidák**: Különböző aszteroidák jelennek meg a képernyő tetejéről, eltérő sebességgel érkeznek
@@ -22,7 +25,7 @@ Egy klasszikus arcade-stílusú lövölde-játék, amely Java Swing-ben készül
 - **Pontszám-rendszer**: Pontokat kapsz az aszteroidák megsemmisítéséért; a nagyobb aszteroidák több pontot adnak
 - **Statisztika Menü**: Tekintsd meg az előző játékaid pontszámait és teljesítményadatait
 
-## 🕹️ Vezérlés
+## Vezérlés
 
 | Billentyű | Funkció |
 |-----------|---------|
@@ -33,13 +36,13 @@ Egy klasszikus arcade-stílusú lövölde-játék, amely Java Swing-ben készül
 | **Szóköz** | Lövés |
 | **ESC** | Vissza a menübe |
 
-## 🛠️ Rendszerkövetelmények
+## Rendszerkövetelmények
 
 - Java 8 vagy újabb verzió
 - 50+ MB szabad hely
 - Operációs rendszer: Windows, macOS vagy Linux
 
-## 📦 Fordítás és Futtatás
+## Fordítás és Futtatás
 
 ### Fordítás
 ```bash
@@ -57,7 +60,7 @@ javac -cp bin:src -d bin src/tests/*.java
 java -cp bin tests.TestRunner
 ```
 
-## 📁 Projekt Szerkezet
+## Projekt Szerkezet
 
 ```
 src/
@@ -83,7 +86,7 @@ images/
 └── Asteroid.png             # Aszteroida sprite
 ```
 
-## 🧪 Tesztelés
+## Tesztelés
 
 A projekt átfogó egységteszteket tartalmaz az alapvető funkciókhoz:
 - Játékmechanika validálása
@@ -91,10 +94,10 @@ A projekt átfogó egységteszteket tartalmaz az alapvető funkciókhoz:
 - Statisztika nyilvántartás
 - Aszteroida és lövedék viselkedés
 
-## 👨‍💻 Szerző
+## Szerző
 
 A programozás alapjai 3 tantárgy nagyházi feladataként készült.
 
-## 📝 Licenc
+## Licenc
 
 Ez a projekt oktatási célokra szól, és kiegészítés nélkül használható.
